@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    color: #fff;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+.wrapper {
+    background: #040006;
+    background: linear-gradient(41deg, #040006 0%, #62005f 80%);
+    background: -webkit-linear-gradient(41deg, #040006 0%, #62005f 80%);
+    background: -moz-linear-gradient(41deg, #040006 0%, #62005f 80%);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    box-sizing: border-box
+}
+
+header {
+    padding: 50px 0;
+}
+
+header .logo {
+    text-transform: uppercase;
+    font-size: 29px;
+    font-weight: 900
+}
+
+header nav {
+    width: 100%;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 24px;
+    z-index: 2;
+    position: relative;
+}
+
+header nav ul li {
+    display: inline-block;
+}
+
+header nav ul li a {
+    color: #fff;
+}
+
+header nav ul li:not(.active):not(.btn) a:hover {
+    border-bottom: 5px solid #FD653D
+}
+
+header nav ul li.btn a {
+    background-color: #FD653D;
+    padding: 9px 17px;
+    border-radius: 5px;
+    transition: all 500ms ease;
+    z-index: 3;
+    position: relative;
+}
+
+header nav ul li.btn a:hover {
+    background-color: #9e3e27;
+}
+
+.herro {
+    padding-bottom: 100px;
+    z-index: 1;
+    position: relative;
+}
+
+.herro--info {
+    width: 520px;
+    padding-top: 70px;
+}
+
+.herro--info h2 {
+    color: #FD7452;
+    font-size: 20px font-weight 600;
+}
+
+.herro--info h1 {
+    font-size: 52px;
+    font-weight: 600
+}
+
+.herro--info p {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 170%;
+    margin: 30px 0;
+}
+
+.herro--info .btn {
+    background-color: #FD653D;
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 5px;
+    border: 0;
+    transition: all 500ms ease;
+}
+
+.herro--info .btn:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.hero--img {
+    position: absolute;
+    top: 80px;
+    right: 100px;
+    left: auto;
+    max-width: 60vw;
+    height: auto;
+}
+
+.herro--info link {
+    font-size: 100px;
+    font-weight: 600
+}
+
+html,
+body {
+    height: 100%;
+}
+
+.wrapper {
+    min-height: 100vh;
+}
+
+
+@media (min-width: 1600px) {
+    .hero--img {
+        max-width: 1100px;
+        right: 50px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .hero--img {
+        left: 200px;
+        right: 20px;
+        max-width: 60vw;
+        top: 60px;
+    }
+}
+
+@media (max-width: 900px) {
+    .herro--info {
+        width: 100%;
+        padding-top: 30px;
+        text-align: center;
+    }
+
+    .hero--img {
+        position: static;
+        display: block;
+        margin: 30px auto 0 auto;
+        max-width: 90vw;
+        width: 100%;
+        top: auto;
+        left: auto;
+        right: auto;
+    }
+
+    header nav ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        position: relative;
+        padding: 0;
+        margin: 0;
+    }
+
+    header nav ul li {
+        width: 100%;
+        text-align: left;
+    }
+
+    header nav ul li a {
+        display: block;
+        width: 100%;
+        padding: 12px 0;
+    }
+
+    header nav ul li.btn {
+        width: auto;
+        align-self: flex-start;
+    }
+
+    header nav ul li.btn a {
+        display: inline-block;
+        width: auto;
+        padding: 6px 12px;
+        font-size: 13px;
+        border-radius: 3px;
+        margin-left: 0;
+        margin-right: 0;
+        box-sizing: border-box;
+        white-space: nowrap;
+    }
+}
